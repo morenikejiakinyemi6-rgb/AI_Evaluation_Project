@@ -1,0 +1,11 @@
+task_id,model,question,reference_answer,model_answer,grade,input_tokens,output_tokens,estimated_cost_usd
+1,gpt-6-luna,What is the capital of Nigeria?,Abuja,Abuja,1,19,20,1.19e-05
+2,gpt-6-luna,What is the chemical symbol for zinc?,Zn,Zn,1,20,19,1.15e-05
+3,gpt-6-luna,How many chromosomes are in a typical human somatic cell?,46,46,1,24,20,1.24e-05
+4,gpt-6-luna,What is the largest organ in the human body?,Skin,Skin,1,22,34,1.92e-05
+5,gpt-6-luna,Who wrote Things Fall Apart?,Chinua Achebe,Chinua Achebe,1,18,32,1.7800000000000002e-05
+6,gpt-6-luna,What is the SI unit of force?,Newton,newton (N),0,20,28,1.6e-05
+7,gpt-6-luna,What is the square root of 144?,12,12,1,21,25,1.4599999999999999e-05
+8,gpt-6-luna,Which planet is closest to the Sun?,Mercury,Mercury,1,20,19,1.15e-05
+9,gpt-6-luna,What is the scientific name of the domestic cat?,Felis catus,Felis catus,1,22,26,1.5199999999999998e-05
+10,gpt-6-luna,In what year did Nigeria gain independence?,1960,1960,1,20,24,1.4e-05
